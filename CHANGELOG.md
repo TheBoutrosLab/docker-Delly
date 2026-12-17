@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.8.5] - 2026-12-17
+
+### Changed
+
+- Update Delly from `v2.8.2` to `v2.8.5`
+
 ## [2.8.2] - 2026-11-16
 
 ### Changed
@@ -197,3 +203,5 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 [2.6.0]: https://github.com/TheBoutrosLab/docker-Delly/compare/v2.5.1...v2.6.0
 [2.7.0]: https://github.com/TheBoutrosLab/docker-Delly/compare/v2.6.0...v2.7.0
 [2.8.1]: https://github.com/TheBoutrosLab/docker-Delly/compare/v2.7.0...v2.8.1
+[2.8.2]: https://github.com/TheBoutrosLab/docker-Delly/compare/v2.8.1...v2.8.2
+[2.8.5]: https://github.com/TheBoutrosLab/docker-Delly/compare/v2.8.2...v2.8.5
