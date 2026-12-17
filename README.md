@@ -4,7 +4,7 @@ Boutros Lab Docker image for Delly.
 # Version
 | Tool | Version |
 |------|---------|
-| Delly | 2.8.2 |
+| Delly | 2.8.5 |
 
 ---
 
